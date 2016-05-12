@@ -1,1 +1,1 @@
-[Spanish](es/boot) || [English](en/boot)
+[Spanish](es_101_boot) || [English](en_101_boot)
