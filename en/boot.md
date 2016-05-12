@@ -1,0 +1,1 @@
+Welcome to laravel course for beginners!

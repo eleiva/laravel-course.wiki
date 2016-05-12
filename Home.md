@@ -1,1 +1,1 @@
-[Spanish](home_es) || [English](home_en)
+[Spanish](es/boot) || [English](en/boot)
