@@ -1,0 +1,1 @@
+Bienvenido al curso Laravel para principiantes!
